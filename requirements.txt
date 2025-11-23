@@ -1,0 +1,9 @@
+fastapi[standard]
+pydantic
+psycopg2
+sqlalchemy
+passlib[argon2]
+pyjwt
+python-jose
+pydantic-settings
+alembic
